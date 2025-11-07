@@ -4,31 +4,17 @@ A simple chess running on a console
 
 ## Board Setup
 
-in X-Y coordinates
-
-  0 1 2 3 4 5 6 7 (x-Axis)
-0
-1
-2
-3
-4
-5
-6
-7
-(y-Axis)
-
 in column-row coordinate
 
-(row)
-8
-7
-6
-5
-4
-3
-2
-1
- a b c d e f g h (column)
+<img width="340" height="379" alt="image" src="https://github.com/user-attachments/assets/936e1917-4bf6-46f2-a602-7e5ee3eeac10" />
+
+in X-Y coordinates
+
+<img width="340" height="373" alt="image" src="https://github.com/user-attachments/assets/292abef8-0b33-4d2b-aca7-98b2b7c7a8b5" />
+
+
+
+
 
 ## Pre-requisites
 
